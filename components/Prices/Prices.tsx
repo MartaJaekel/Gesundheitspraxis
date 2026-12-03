@@ -124,7 +124,7 @@ const StyledSubtitle = styled.div`
 
 const Card = styled.div`
   background-color: #fffdfb;
-  border-radius: 6px;
+  border-radius: 5px;
   padding: 30px;
   width: 340px;
   box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 13px 0px;
