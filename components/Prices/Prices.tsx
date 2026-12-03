@@ -8,49 +8,42 @@ export default function Prices() {
     {
       name: "Lomi Lomi Massage",
       durations: [
-        { duration: "60 Minuten", price: "80 €" },
-        { duration: "90 Minuten", price: "110 €" },
-        { duration: "120 Minuten", price: "135 €" },
+        { duration: "60 Minuten", price: "85 €" },
+        { duration: "90 Minuten", price: "115 €" },
+        { duration: "120 Minuten", price: "140 €" },
       ],
     },
-    {
-      name: "Aromaölmassage",
-      durations: [
-        { duration: "60 Minuten", price: "70 €" },
-        { duration: "90 Minuten", price: "90 €" },
-      ],
-    },
-    {
+  {
       name: "Fußreflexzonenmassage",
-      durations: [{ duration: "60 Minuten", price: "65 €" }],
+      durations: [{ duration: "60 Minuten", price: "70 €" }],
     },
 
     {
       name: "Teil- oder Ganzkörpermassage",
       durations: [
-        { duration: "60 Minuten", price: "70 €" },
-        { duration: "90 Minuten", price: "100 €" },
-        { duration: "120 Minuten", price: "125 €" },
+        { duration: "60 Minuten", price: "75 €" },
+        { duration: "90 Minuten", price: "105 €" },
+        { duration: "120 Minuten", price: "130 €" },
       ],
     },
     {
       name: "Schulter-, Rücken- & Nackenmassage",
       durations: [
-        { duration: "45 Minuten", price: "55 €" },
-        { duration: "60 Minuten", price: "70 €" },
+        { duration: "45 Minuten", price: "60 €" },
+        { duration: "60 Minuten", price: "75 €" },
       ],
     },
     {
       name: "Ganzheitliche Massage",
       durations: [
-        { duration: "60 Minuten", price: "70 €" },
-        { duration: "90 Minuten", price: "100 €" },
-        { duration: "120 Minuten", price: "125 €" },
+        { duration: "60 Minuten", price: "75 €" },
+        { duration: "90 Minuten", price: "105 €" },
+        { duration: "120 Minuten", price: "130 €" },
       ],
     },
     {
       name: "Ganzheitliche Bowen-Methode",
-      durations: [{ duration: "60 Minuten", price: "65 €" }],
+      durations: [{ duration: "60 Minuten", price: "75 €" }],
     },
     {
       name: "Schwangerschaftsmassage",
@@ -131,7 +124,7 @@ const StyledSubtitle = styled.div`
 
 const Card = styled.div`
   background-color: #fffdfb;
-  border-radius: 6px;
+  border-radius: 5px;
   padding: 30px;
   width: 340px;
   box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 13px 0px;
