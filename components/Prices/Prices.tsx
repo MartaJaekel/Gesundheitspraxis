@@ -48,8 +48,8 @@ export default function Prices() {
     {
       name: "Schwangerschaftsmassage",
       durations: [
-        { duration: "60 Minuten", price: "70 €" },
-        { duration: "90 Minuten", price: "100 €" },
+        { duration: "60 Minuten", price: "75 €" },
+        { duration: "90 Minuten", price: "105 €" },
       ],
     },
   ];
@@ -124,7 +124,7 @@ const StyledSubtitle = styled.div`
 
 const Card = styled.div`
   background-color: #fffdfb;
-  border-radius: 6px;
+  border-radius: 5px;
   padding: 30px;
   width: 340px;
   box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 13px 0px;
